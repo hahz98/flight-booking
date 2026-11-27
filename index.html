@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SkyWay - ابحث عن رحلتك الجوية واكتشف وجهات جديدة">
+  <title>SkyWay - حجز الطيران</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container navbar">
+      <a href="#" class="logo">Sky<span>Way</span></a>
+      <nav aria-label="القائمة الرئيسية">
+        <a href="#">الرئيسية</a>
+        <a href="#booking">حجز الرحلات</a>
+        <a href="#destinations">الوجهات</a>
+        <a href="#contact">اتصل بنا</a>
+      </nav>
+      <div class="nav-buttons">
+        <a href="#" class="login">تسجيل الدخول</a>
+        <a href="#" class="register">إنشاء حساب</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <span class="tag">رحلتك تبدأ من هنا</span>
+        <h1>اكتشف العالم<br>واحجز رحلتك بسهولة</h1>
+        <p>ابحث عن أفضل الرحلات الجوية واستمتع بتجربة سفر مميزة.</p>
+      </div>
+    </section>
+
+    <section class="booking-section" id="booking">
+      <div class="container">
+        <div class="booking-card">
+          <h2>ابحث عن رحلتك</h2>
+          <div class="trip-options">
+            <label><input type="radio" name="trip" checked> ذهاب وعودة</label>
+            <label><input type="radio" name="trip"> ذهاب فقط</label>
+          </div>
+
+          <form class="booking-form" action="#" method="get">
+            <div class="field">
+              <label for="from">من</label>
+              <input id="from" name="from" type="text" placeholder="مدينة المغادرة">
+            </div>
+            <div class="field">
+              <label for="to">إلى</label>
+              <input id="to" name="to" type="text" placeholder="مدينة الوصول">
+            </div>
+            <div class="field">
+              <label for="departure">تاريخ المغادرة</label>
+              <input id="departure" name="departure" type="date">
+            </div>
+            <div class="field">
+              <label for="return">تاريخ العودة</label>
+              <input id="return" name="return" type="date">
+            </div>
+            <div class="field">
+              <label for="passengers">المسافرون</label>
+              <select id="passengers" name="passengers">
+                <option>مسافر واحد</option>
+                <option>مسافران</option>
+                <option>3 مسافرين</option>
+                <option>4 مسافرين</option>
+                <option>5 مسافرين</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="class">درجة السفر</label>
+              <select id="class" name="class">
+                <option>الدرجة الاقتصادية</option>
+                <option>درجة رجال الأعمال</option>
+                <option>الدرجة الأولى</option>
+              </select>
+            </div>
+            <div class="form-action">
+              <button class="search-btn" type="button">البحث عن الرحلات ✈</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="destinations container" id="destinations">
+      <div class="section-title">
+        <h2>وجهاتنا المميزة</h2>
+        <p>اكتشف أجمل الوجهات حول العالم</p>
+      </div>
+      <div class="destination-grid">
+        <article class="destination">
+          <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=800" alt="منظر ساحلي في إيطاليا" loading="lazy">
+          <div><h3>إيطاليا</h3><p>رحلات مميزة إلى إيطاليا</p></div>
+        </article>
+        <article class="destination">
+          <img src="https://images.unsplash.com/photo-1512632578888-169bbbc64f33?w=800" alt="مدينة دبي" loading="lazy">
+          <div><h3>دبي</h3><p>اكتشف مدينة المستقبل</p></div>
+        </article>
+        <article class="destination">
+          <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?w=800" alt="مدينة إسطنبول" loading="lazy">
+          <div><h3>تركيا</h3><p>استمتع بجمال إسطنبول</p></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <h2>SkyWay</h2>
+    <p>رحلتك معنا تبدأ بذكريات جميلة.</p>
+    <p>© 2026 SkyWay - حسين الزبيدي  </p>
+  </footer>
+</body>
+</html>
